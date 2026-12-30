@@ -2,7 +2,8 @@
 
 An AI-powered customer support chatbot built using Python, Google Gemini API and Streamlit. It answers customer questions using a predefined company knowledge base and maintains conversation context.
 
-# Live Demo: https://heero-ai-customer-support-chatbot-vfbfyafok57yxze7sdbiuz.streamlit.app/
+# Live Demo:#
+https://heero-ai-customer-support-chatbot-vfbfyafok57yxze7sdbiuz.streamlit.app/
 
 ## Features
 
